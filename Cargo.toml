@@ -1,0 +1,15 @@
+[package]
+name = "deterministic-zero-llm-policy-brake"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Deterministic zero-LLM fast-lane policy brake, Gray-code combinadic router, eight-criterion gate, fail-closed adapter registry, and SHA-256 chained audit receipts."
+
+[lib]
+name = "deterministic_policy_brake"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
